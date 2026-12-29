@@ -1,0 +1,12 @@
+ h1{
+    font-weight: 400;
+    text-decoration: underline red dashed;
+ }
+
+ p{
+    font-style:oblique 10deg;
+    text-transform: capitalize;
+}
+ol{
+    list-style:none;
+}
